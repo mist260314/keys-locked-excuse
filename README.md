@@ -9,8 +9,10 @@ Inside - One-Sentence Excuse**
 (https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01).
 
 A lockout retold as a relationship negotiation — the keys shut
-the owner out, deliver their feelings under the door, and name
-their price for coming back:
+the owner out, deliver their feelings under the door like a
+ransom note written in breakup language, and name their price
+for coming back: an apology to the spare key, the understudy
+who has waited in a drawer for exactly this vindication:
 
 > Sorry I'm late — my keys locked themselves inside, slid a
 > note under the door saying they needed space, and won't
