@@ -75,7 +75,8 @@ enforceBrief(EXCUSE);
 
 // Fixed literal plus one trailing newline: every run writes
 // byte-identical entry.txt, with no timestamps or randomness,
-// so grading sees exactly the same entry on every run.
+// so grading sees exactly the same entry on every run — the
+// keys may be negotiating, but the output never does.
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), `${EXCUSE}\n`, "utf8");
